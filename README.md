@@ -175,6 +175,9 @@ menuzh.py               菜名中文词表 + 评分/推荐语
 xiba.py                 西八计分
 members_md.py           群成员.md 读写（欧榜 / 非榜按群统计用）
 memory.py               记忆导出成 Markdown
+assets/
+  avatar.png            机器人头像
+  凿.gif                「凿」的举牌表情包（话里带这个字就发，842 KB）
 plugins/bernie/
   persona.py            提示词分层组装
   worldbook.py          世界书关键词触发
