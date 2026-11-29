@@ -51,7 +51,7 @@ QQ  ←→  LuckyLillia（协议端，OneBot v11）  ←→  bot.py  ←→  Dee
 | **定数表** | 按定数出曲绘墙长图 |
 | **抽卡** | 1628 张曲绘，按难度分五档稀有度，每天两张 |
 | **卡包 / 卡池** | 按稀有度看收藏，可 @ 别人看他的收集 |
-| **欧非榜** | 按群统计运气排行，带头像 |
+| **欧榜 / 非榜** | 本群最欧 / 最非，带头像，无名不计 |
 
 ### 其他
 
@@ -173,7 +173,7 @@ songcard.py             定数抽歌 / 曲绘墙
 menu5c.py               5C 食堂
 menuzh.py               菜名中文词表 + 评分/推荐语
 xiba.py                 西八计分
-members_md.py           群成员.md 读写（欧非榜按群统计用）
+members_md.py           群成员.md 读写（欧榜 / 非榜按群统计用）
 memory.py               记忆导出成 Markdown
 plugins/bernie/
   persona.py            提示词分层组装
