@@ -35,6 +35,8 @@ QQ  ←→  LuckyLillia（协议端，OneBot v11）  ←→  bot.py  ←→  Dee
 
 - **不 @ 不理**（`at_only`），关键词和随机触发全关
 - **群里默认不跑 LLM**，只响应指令——220 人的群，聊天会烧穿预算
+- **复读**：同一个群连续 3 条一模一样的文字（不管是不是同一个人）就跟一次，同群 20 秒冷却。
+  带图的不算、`/` 开头不算、免 @ 指令不算——否则连发三次「抽卡」会被复读吃掉
 - 私聊才能聊天，全接
 
 ### maimai DX
@@ -53,6 +55,7 @@ QQ  ←→  LuckyLillia（协议端，OneBot v11）  ←→  bot.py  ←→  Dee
 
 ### 其他
 
+- **「凿」**：话里带「凿」就甩一张举牌表情包，不 @ 也算、不吃冷却和额度
 - **今日运势**：分数 / 洋快餐 / 曲目 / Phigros / 冰淇淋，每人每天一份，可重抽一次
 - **5C 食堂**：克莱蒙特五个食堂今天早中晚吃什么（主人专属）
 - **西八 / 烧烤**：随机贴图 + 计分 + 点赞榜
@@ -115,8 +118,10 @@ python bot.py
 | `今日运势` ★ | 今日签 |
 | `重新抽签` ★ | 重摇一份（每天一次） |
 | `抽卡` ★ | 抽两张曲绘 |
-| `卡包` ★ `卡池 UR` ★ `欧非榜` ★ | 看收藏和排行 |
+| `卡包` ★ `卡池 UR` ★ | 看收藏和排行 |
+| `欧榜` ★ `非榜` ★ | 本群最欧 / 最非（私聊看全服） |
 | `随机西八` ★ `随机烧烤` ★ | 随机贴图 |
+| `凿` ★ | 举牌表情包 |
 | `/5C吃什么` | 今天食堂吃什么（主人专属） |
 | `/help` | 全部指令 |
 
@@ -161,11 +166,14 @@ bot.py                  主程序：WS 服务、限流、节奏、成本、指�
 console.py              本地测试台，不接 QQ 也能聊
 maimai.py               查分 + B50 渲染（Pillow）
 songdb.py               落雪曲库（1360 首）
-gacha.py                抽卡 / 卡包 / 卡池 / 欧非榜
+gacha.py                抽卡 / 卡包 / 卡池 / 欧榜 / 非榜
+luck_top.py             欧气计算（64 进制权重）+ 排行渲染
 fortune.py              今日运势
 songcard.py             定数抽歌 / 曲绘墙
 menu5c.py               5C 食堂
+menuzh.py               菜名中文词表 + 评分/推荐语
 xiba.py                 西八计分
+members_md.py           群成员.md 读写（欧非榜按群统计用）
 memory.py               记忆导出成 Markdown
 plugins/bernie/
   persona.py            提示词分层组装
@@ -201,10 +209,11 @@ python budget_test.py     # 预算闸门
 python gacha_test.py      # 抽卡
 python fortune_test.py    # 运势
 python songcard_test.py   # 定数
-python x8_cmd_test.py     # 免 @ 指令
+python luck_board_test.py # 欧榜 / 非榜
+python menu5c_test.py     # 5C 食堂
 ```
 
-二十多个测试脚本，全部离线跑（mock 掉 QQ 和外部 API）。
+十六个测试脚本，全部离线跑（mock 掉 QQ 和外部 API）。
 
 ---
 
