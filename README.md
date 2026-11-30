@@ -64,6 +64,49 @@ QQ  ←→  LuckyLillia（协议端，OneBot v11）  ←→  bot.py  ←→  Dee
 
 ---
 
+## 截图
+
+**B50 查分** —— 仿官方 5 列网格，牌子、段位、评级逐字配色
+
+<p align="center">
+  <img src="screenshots/b50.jpg" width="460">
+</p>
+
+<p align="center">
+  <img src="screenshots/fortune.jpg" width="300">
+  <img src="screenshots/gacha.jpg" width="300">
+  <br>
+  <sub>今日运势 · 抽卡</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/bag.jpg" width="300">
+  <img src="screenshots/pool.jpg" width="300">
+  <br>
+  <sub>卡包 · 卡池</sub>
+</p>
+
+<p align="center">
+  <img src="screenshots/luck.jpg" width="300">
+  <img src="screenshots/menu5c.jpg" width="300">
+  <br>
+  <sub>欧榜 · 5C 食堂</sub>
+</p>
+
+**定数表** —— 按定数出曲绘墙长图
+
+<p align="center">
+  <img src="screenshots/ds_table.jpg" width="280">
+</p>
+
+**「凿」** —— 话里带这个字就甩这张举牌
+
+<p align="center">
+  <img src="assets/%E5%87%BF.gif" width="260">
+</p>
+
+---
+
 ## 快速开始
 
 ### 1. 协议端
@@ -178,6 +221,7 @@ memory.py               记忆导出成 Markdown
 assets/
   avatar.png            机器人头像
   凿.gif                「凿」的举牌表情包（话里带这个字就发，842 KB）
+screenshots/            README 里用的功能截图（压缩过的 jpg）
 plugins/bernie/
   persona.py            提示词分层组装
   worldbook.py          世界书关键词触发
